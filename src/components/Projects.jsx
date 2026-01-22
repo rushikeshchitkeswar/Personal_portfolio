@@ -9,15 +9,15 @@ const projects = [
         title: 'E-Commerce',
         description: 'A full-stack e-commerce platform with product browsing, cart management, secure authentication, and online order processing.',
         image: '/assets/E-commerce.png',
-        liveLink: '#',
-        githubLink: '#'
+        liveLink: 'https://e-commerce-frontend-7cd3.onrender.com',
+        githubLink: 'https://github.com/rushikeshchitkeswar/E-commerce'
     },
     {
         title: 'Personal Portfolio',
         description: 'A responsive personal portfolio website showcasing my skills, projects, experience, and contact information.',
         image: '/assets/portfolio.jpg',
-        liveLink: '#',
-        githubLink: '#'
+        liveLink: 'https://rushikehchitkeshwar.netlify.app/',
+        githubLink: 'hhttps://github.com/rushikeshchitkeswar/Personal_portfolio'
     },
     {
         title: 'Malware Detection Using Ai',
